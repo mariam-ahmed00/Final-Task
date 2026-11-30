@@ -1,0 +1,50 @@
+body {
+    background-color:  lab(61.19% 4.44 1.6 / 0.454); 
+    font-family: Arial;
+    direction:rtl;
+}
+
+
+h1{ 
+    color: navy;
+    font-size: 28px;
+    margin: 20px;
+}
+h2{ 
+    color: #ae586e;
+    font-size: 22px;
+    margin: 15px;
+}
+
+p{ 
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 15px;
+}
+
+table{ 
+    border-collapse: collapse;
+    width: 100%;
+}
+th,td{
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+img{
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+button{
+    background-color: #bdebff;
+    color: navy;
+    border: none; 
+    padding: 10px 20px;
+    border: none;
+    font-size: 22px;
+    padding: 14px 30px;
+    border-radius: 20px;
+}
